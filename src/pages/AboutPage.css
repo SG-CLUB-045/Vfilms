@@ -1,0 +1,230 @@
+/* About Page Styles */
+
+.about-container {
+  position: relative;
+  min-height: 100vh;
+  background-image: url('/bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  overflow: hidden;
+}
+
+/* Top Border */
+.about-top-border {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #8B4513;
+  z-index: 30;
+}
+
+/* VFilms Logo - Top Left */
+.about-logo-container {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  z-index: 20;
+}
+
+.about-logo-checkmark {
+  color: #EF4444;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.about-logo-text {
+  font-family: sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1F2937;
+}
+
+/* Hamburger Menu - Top Right */
+.about-hamburger-menu {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  display: flex;
+  align-items: center;
+  z-index: 20;
+}
+
+.about-menu-button {
+  cursor: pointer;
+  transition: opacity 0.3s;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.about-menu-button:hover {
+  opacity: 0.8;
+}
+
+.about-menu-icon {
+  width: auto;
+  height: auto;
+}
+
+/* Left Section - 50% */
+.about-left-section {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem;
+  padding-top: 6rem;
+  position: relative;
+  z-index: 10;
+}
+
+.about-content {
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.about-heading {
+  font-family: 'Halant';
+  font-size: 2rem;
+  color: #111827;
+  font-weight: normal;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.about-text {
+  font-family: 'InstrumentSans';
+  font-size: 1rem;
+  text-align: center;
+  color: #374151;
+  line-height: 1.8;
+}
+
+/* Statistical Cards */
+.about-cards-container {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  position: relative;
+}
+
+.about-stat-card {
+  background-color: #FFFDD0;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  min-width: 120px;
+  transform: rotate(-2deg);
+  position: relative;
+}
+
+.card-1 {
+  transform: rotate(-3deg);
+  z-index: 3;
+}
+
+.card-2 {
+  transform: rotate(1deg);
+  margin-left: -1rem;
+  z-index: 2;
+}
+
+.card-3 {
+  transform: rotate(-2deg);
+  margin-left: -1rem;
+  z-index: 1;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111827;
+  font-family: 'InstrumentSans', sans-serif;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: #8B4513;
+  font-family: 'InstrumentSans', sans-serif;
+  font-weight: 500;
+}
+
+/* Right Section - 50% */
+.about-right-section {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  /* padding: 4rem; */
+  padding-top: 6rem;
+  position: relative;
+  z-index: 10;
+}
+
+.about-right-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  margin-right: 20%;
+  justify-content: center;
+  width: 100%;
+}
+
+.about-right-text {
+  font-family: 'IslandMoments';
+  font-size: 3rem;
+  color: #111827;
+  line-height: 1.6;
+  text-align: center;
+  font-weight: normal;
+}
+
+.about-visual {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.about-visual-container {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.about-visual-image {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  position: relative;
+  z-index: 1;
+}
+
+.about-group-image {
+  position: absolute;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  z-index: 2;
+  top: 0;
+  left: 0;
+}
+

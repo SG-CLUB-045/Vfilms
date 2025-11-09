@@ -1,0 +1,205 @@
+/* Service Page Styles */
+
+.service-container {
+  position: relative;
+  min-height: 100vh;
+  background-image: url('/bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header Strip */
+.service-header {
+  position: relative;
+  width: 100%;
+  background-color: #D4C4B0;
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 20;
+}
+
+.service-logo-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.service-logo-checkmark {
+  color: #EF4444;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.service-logo-text {
+  font-family: sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1F2937;
+}
+
+.service-hamburger-menu {
+  display: flex;
+  align-items: center;
+}
+
+.service-menu-button {
+  cursor: pointer;
+  transition: opacity 0.3s;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.service-menu-button:hover {
+  opacity: 0.8;
+}
+
+.service-menu-icon {
+  width: auto;
+  height: auto;
+}
+
+/* Main Content */
+.service-main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  gap: 4rem;
+}
+
+/* Motto */
+.service-motto-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.service-motto {
+  font-family: 'Halant', serif;
+  font-size: 2.5rem;
+  color: #111827;
+  font-weight: normal;
+  text-align: center;
+  margin: 0;
+}
+
+.service-brushstroke {
+  width: 120px;
+  height: 8px;
+  background-color: #1E3A8A;
+  border-radius: 4px;
+}
+
+/* Service Images Container */
+.service-images-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* Image Wrapper */
+.service-image-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-1 {
+  transform: rotate(-3deg);
+}
+
+.image-2 {
+  transform: rotate(1deg);
+}
+
+.image-3 {
+  transform: rotate(2deg);
+}
+
+/* Tape */
+.service-tape {
+  position: absolute;
+  width: 60px;
+  height: 20px;
+  background-color: #F5E6D3;
+  border: 1px solid #E5D5C3;
+  z-index: 15;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.tape-1 {
+  top: -10px;
+  left: 20px;
+  transform: rotate(-15deg);
+}
+
+.tape-2 {
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-5deg);
+}
+
+.tape-3 {
+  top: -10px;
+  right: 20px;
+  transform: rotate(15deg);
+}
+
+/* Polaroid Style */
+.service-polaroid {
+  background-color: white;
+  padding: 1rem 1rem 1rem 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  position: relative;
+  z-index: 10;
+}
+
+.service-image {
+  width: 280px;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.service-image-label {
+  font-family: 'Halant', serif;
+  font-size: 1.125rem;
+  color: #111827;
+  text-align: center;
+  margin-top: 1rem;
+  margin-bottom: 0;
+  font-weight: normal;
+}
+
+/* Bottom Border */
+.service-bottom-border {
+  width: 100%;
+  height: auto;
+  margin-top: auto;
+  position: relative;
+  z-index: 5;
+}
+
+.service-border-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+

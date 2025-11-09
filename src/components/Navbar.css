@@ -1,0 +1,146 @@
+/* Navbar Styles */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background-color: transparent;
+  z-index: 1000;
+  padding: 1rem 2rem;
+  transition: all 0.3s ease;
+}
+
+.navbar-scrolled {
+  background-color: rgba(244, 244, 244, 0.897);
+  opacity: 0.6;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2rem;
+  max-width: 100%;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* VFilms Logo */
+.navbar-logo {
+  position: absolute;
+  left: 2rem;
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+
+.navbar-logo-visible {
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: all;
+}
+
+.navbar-logo-image {
+  height: 2.5rem;
+  width: auto;
+}
+
+/* Navigation Links */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  opacity: 0;
+  transform: translateX(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+
+.navbar-links-visible {
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: all;
+}
+
+.navbar-link {
+  font-family: 'InstrumentSans', sans-serif;
+  font-size: 1rem;
+  color: #1F2937;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.navbar-link:hover {
+  color: #F15D2B;
+}
+
+/* Let's Talk Button */
+.navbar-cta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #F15D2B;
+  color: white;
+  padding: 0.625rem 1.25rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-family: 'InstrumentSans', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  opacity: 0;
+  transform: translateX(20px);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.navbar-cta-visible {
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: all;
+}
+
+.navbar-cta:hover {
+  background-color: #E04A1A;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(241, 93, 43, 0.3);
+}
+
+.navbar-envelope-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* Toggle Button */
+.navbar-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s ease;
+  z-index: 1001;
+}
+
+.navbar-toggle:hover {
+  opacity: 0.8;
+}
+
+.navbar-toggle-icon {
+  width: auto;
+  height: auto;
+  max-width: 24px;
+  max-height: 24px;
+}
+
+

@@ -1,0 +1,190 @@
+/* Portfolio Page Styles */
+
+.portfolio-page-container {
+  position: relative;
+  min-height: 100vh;
+  background-image: url('/bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  overflow: hidden;
+}
+
+
+/* Main Content */
+.portfolio-main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 6rem 2rem;
+  position: relative;
+  z-index: 10;
+}
+
+/* Title Container */
+.portfolio-title-container {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.portfolio-title {
+  font-family: 'Halant';
+  font-size: 40px;
+  color: #111827;
+  font-weight: normal;
+  margin: 0 0 1rem 0;
+}
+
+.portfolio-subtitle {
+  font-family: 'InstrumentSans';
+  font-size: 24px;
+  color: #374151;
+  margin: 0;
+}
+
+/* Video Section */
+.portfolio-video-section {
+  width: 100%;
+  max-width: 75%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.portfolio-film-strip {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.portfolio-film-strip-image {
+  width: 70%;
+  height: auto;
+  position: relative;
+  z-index: 1;
+}
+
+.portfolio-video-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 70%;
+  height: 68%;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  z-index: 2;
+  padding: 0;
+}
+
+.portfolio-video-thumbnail {
+  flex: 1;
+  height: 100%;
+  max-width: 72%;
+  background-color: #E5E7EB;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.portfolio-thumbnail-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  filter: blur(0.5px);
+}
+
+.portfolio-play-button {
+  position: absolute;
+  z-index: 3;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.portfolio-play-button:hover {
+  transform: scale(1.1);
+}
+
+.portfolio-arrow {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: opacity 0.3s;
+  z-index: 3;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.portfolio-arrow:hover {
+  opacity: 0.8;
+}
+
+.portfolio-arrow-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.portfolio-arrow-left {
+  width: 80px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.portfolio-arrow-right {
+  width: 80px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+/* Left Camera Illustration */
+.portfolio-camera-illustration {
+  position: absolute;
+  left: 8%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: auto;
+  height: auto;
+  z-index: 5;
+  opacity: 0.8;
+}
+
+.portfolio-camera-image {
+  width: 75%;
+  height: 75%;
+}
+
+/* Bottom Right Ornament */
+.portfolio-footer-ornament {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: auto;
+  height: auto;
+  z-index: 5;
+  opacity: 0.8;
+}
+
+.portfolio-ornament-image {
+  width: 100%;
+  height: auto;
+}
+

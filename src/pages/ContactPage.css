@@ -1,0 +1,265 @@
+/* Contact Page Styles */
+
+.contact-container {
+  position: relative;
+  min-height: 100vh;
+  background-image: url('/bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  overflow: hidden;
+  padding: 2rem;
+}
+
+.contact-menu-button {
+  cursor: pointer;
+  transition: opacity 0.3s;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.contact-menu-button:hover {
+  opacity: 0.8;
+}
+
+.contact-menu-icon {
+  width: auto;
+  height: auto;
+}
+
+/* Top Right Decorative Element */
+.contact-top-decoration {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 25%;
+  height: auto;
+  z-index: 5;
+  opacity: 0.9;
+  overflow: hidden;
+}
+
+.contact-top-decoration-image {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Bottom Left Decorative Element */
+.contact-bottom-decoration {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 500px;
+  height: auto;
+  z-index: 5;
+  opacity: 0.9;
+  overflow: hidden;
+}
+
+.contact-bottom-decoration-image {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Main Content */
+.contact-main-content {
+  display: flex;
+  min-height: 100vh;
+  padding: 6rem 4rem;
+  position: relative;
+  z-index: 10;
+}
+
+/* Left Section - Text */
+.contact-left-section {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-right: 4rem;
+}
+
+.contact-text-content {
+  max-width: 90%;
+}
+
+.contact-description {
+  font-family: 'InstrumentSans', sans-serif;
+  font-size: 1.125rem;
+  color: #111827;
+  line-height: 1.8;
+  margin: 0;
+  text-align: left;
+}
+
+/* Right Section - Form */
+.contact-right-section {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 4rem;
+}
+
+.contact-form-container {
+  width: 100%;
+  max-width: 500px;
+}
+
+.contact-form-heading {
+  font-family: 'InstrumentSans', sans-serif;
+  font-size: 2.5rem;
+  color: #111827;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+  text-align: left;
+}
+
+.contact-form-subheading {
+  font-family: 'InstrumentSans', sans-serif;
+  font-size: 1rem;
+  color: #374151;
+  margin: 0 0 2rem 0;
+  text-align: left;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact-form-field {
+  width: 100%;
+}
+
+.contact-input,
+.contact-textarea {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 1px solid #D1D5DB;
+  border-radius: 0.5rem;
+  font-family: 'InstrumentSans', sans-serif;
+  font-size: 1rem;
+  color: #111827;
+  background-color: white;
+  transition: border-color 0.3s;
+}
+
+.contact-input:focus,
+.contact-textarea:focus {
+  outline: none;
+  border-color: #EF4444;
+}
+
+.contact-input::placeholder,
+.contact-textarea::placeholder {
+  color: #9CA3AF;
+}
+
+.contact-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.contact-submit-button {
+  background-color: #EF4444;
+  color: white;
+  padding: 0.875rem 2rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-family: 'InstrumentSans', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.3s;
+  align-self: flex-start;
+}
+
+.contact-submit-button:hover {
+  opacity: 0.9;
+}
+
+.contact-submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Success Message */
+.contact-success-message {
+  background-color: #10B981;
+  color: white;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-family: 'InstrumentSans', sans-serif;
+  font-size: 1rem;
+  text-align: center;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Error Message */
+.contact-error-message {
+  background-color: #EF4444;
+  color: white;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-family: 'InstrumentSans', sans-serif;
+  font-size: 1rem;
+  text-align: center;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Error Text for Individual Fields */
+.contact-error-text {
+  color: #EF4444;
+  font-size: 0.875rem;
+  font-family: 'InstrumentSans', sans-serif;
+  margin-top: 0.5rem;
+  display: block;
+}
+
+/* Error State for Input Fields */
+.contact-input-error {
+  border-color: #EF4444 !important;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Bottom Contact Information */
+.contact-info-container {
+  position: absolute;
+  bottom: 3rem;
+  right: 4rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  z-index: 15;
+}
+
+.contact-email,
+.contact-phone {
+  font-family: 'InstrumentSans', sans-serif;
+  font-size: 1rem;
+  color: #EF4444;
+}
+
+.contact-separator {
+  color: #EF4444;
+  font-size: 1rem;
+}
+
